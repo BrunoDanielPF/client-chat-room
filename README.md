@@ -4,6 +4,19 @@ Projeto desenvolvido utilizando a tecnologia Chat-GPT
 
 Este é um componente React que implementa uma sala de chat usando WebSockets e a biblioteca `stompjs` para se comunicar com um servidor de chat.
 
+## Ambiente de desenvolvimento
+
+Use Node.js 20.19+ (série 20) ou 22.12+ e npm 9+. O projeto foi validado com Node.js 24 e npm 11. A configuração `.npmrc` preserva a resolução de peer dependencies usada pelo lockfile original.
+
+```bash
+npm ci
+npm run test:security
+npm test -- --watchAll=false
+npm run build
+```
+
+O teste de segurança verifica as cópias transitivas de `domutils` relacionadas à CVE-2026-145164 e a compatibilidade do parser de feeds e do formatador de erros.
+
 ## Dependências
 
 Certifique-se de ter as seguintes dependências instaladas no seu projeto React:

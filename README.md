@@ -6,13 +6,13 @@ Este é um componente React que implementa uma sala de chat usando WebSockets e 
 
 ## Ambiente de desenvolvimento
 
-Use Node.js 20.19+ (série 20) ou 22.12+ e npm 9+. O projeto foi validado com Node.js 24 e npm 11. A configuração `.npmrc` preserva a resolução de peer dependencies usada pelo lockfile original.
+Use Node.js 24.x e npm 9+. O runtime foi fixado na versão principal validada localmente (Node.js 24, npm 11) para que a Vercel não selecione automaticamente uma versão principal diferente. A configuração `.npmrc` preserva a resolução de peer dependencies usada pelo lockfile original.
 
 ```bash
 npm ci
 npm run test:security
 npm test -- --watchAll=false
-npm run build
+CI=true npm run build
 ```
 
 O teste de segurança verifica as cópias transitivas de `domutils` relacionadas à CVE-2026-145164 e a compatibilidade do parser de feeds e do formatador de erros.

@@ -182,7 +182,7 @@ const ChatRoom = () => {
           )}
     
           {isEmptyMessage && (
-            <MessageModal closeModal={closeModal} />
+            <MessageModal closeModal={() => setIsEmptyMessage(false)} />
           )}
         </div>
       );

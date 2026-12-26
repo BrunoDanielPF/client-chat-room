@@ -58,6 +58,9 @@ const ChatRoom = () => {
                 publicChats.push(payloadData);
                 setPublicChats([...publicChats]);
                 break;
+            default:
+                // Ignore message types that the client does not handle.
+                break;
         }
     };
 
